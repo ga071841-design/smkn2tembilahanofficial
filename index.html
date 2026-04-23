@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags: Bagian ini sangat penting agar muncul di Google -->
+    <title>SMK Negeri 2 Tembilahan | Sekolah Pusat Keunggulan</title>
+    <meta name="description" content="Website resmi SMK Negeri 2 Tembilahan. Sekolah kejuruan unggulan dengan 9 program keahlian teknik di Indragiri Hilir, Riau. Siap kerja, mandiri, dan kreatif.">
+    <meta name="keywords" content="SMK N 2 Tembilahan, SMKN 2 Tembilahan, Sekolah Tembilahan, SMK Riau, Teknik Jaringan, Otomotif Tembilahan">
+    <meta name="author" content="SMK Negeri 2 Tembilahan">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph (Agar bagus saat dibagikan ke WA/FB) -->
+    <meta property="og:title" content="SMK Negeri 2 Tembilahan | Sekolah Pusat Keunggulan">
+    <meta property="og:description" content="Membangun generasi vokasi unggul dan berkarakter di Tembilahan.">
+    <meta property="og:type" content="website">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome & Google Fonts -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Tailwind Configuration & CSS -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1e3a8a', // Blue-900
+                        secondary: '#f59e0b', // Amber-500
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-pattern {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(30, 58, 138, 0.85)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <span class="font-bold text-xl text-primary block leading-tight">SMK N 2 Tembilahan</span>
+                        <span class="text-xs text-gray-500 font-medium">Bisa! Hebat! Siap Kerja!</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#beranda" class="text-gray-600 hover:text-primary font-medium transition">Beranda</a>
+                    <a href="#visimisi" class="text-gray-600 hover:text-primary font-medium transition">Visi & Misi</a>
+                    <a href="#jurusan" class="text-gray-600 hover:text-primary font-medium transition">Program Keahlian</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-primary font-medium transition">Kontak</a>
+                    <a href="#daftar" class="bg-primary text-white px-5 py-2 rounded-full font-medium hover:bg-blue-800 transition shadow-md">PPDB Online</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary focus:outline-none text-2xl">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#beranda" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Beranda</a>
+                <a href="#visimisi" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Visi & Misi</a>
+                <a href="#jurusan" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Program Keahlian</a>
+                <a href="#kontak" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-pattern pt-32 pb-20 md:pt-48 md:pb-32 flex items-center min-h-[90vh]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-secondary/20 text-secondary border border-secondary/50 text-sm font-semibold mb-6 backdrop-blur-sm">
+                Tahun Ajaran 2026/2027
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Membangun Generasi Vokasi <br class="hidden md:block"> <span class="text-secondary">Unggul & Berkarakter</span>
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-200 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                SMK Negeri 2 Tembilahan mendidik putra-putri daerah menjadi tenaga ahli profesional, siap kerja, wirausaha, dan berdaya saing global melalui fasilitas teaching factory berstandar industri.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#jurusan" class="bg-secondary text-gray-900 font-bold px-8 py-3.5 rounded-full hover:bg-yellow-400 transition transform hover:scale-105 shadow-lg">Jelajahi Jurusan</a>
+                <a href="#kontak" class="bg-transparent border-2 border-white text-white font-bold px-8 py-3.5 rounded-full hover:bg-white/10 transition">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visi Misi Section -->
+    <section id="visimisi" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Arah Gerak Kami</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-primary">Visi & Misi Sekolah</h3>
+                <div class="w-20 h-1 bg-secondary mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Visi -->
+                <div class="bg-primary text-white rounded-3xl p-10 shadow-2xl relative overflow-hidden h-full flex flex-col justify-center">
+                    <div class="absolute top-0 right-0 opacity-10 text-9xl transform translate-x-4 -translate-y-4">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h4 class="text-3xl font-bold mb-6 flex items-center gap-3 relative z-10">
+                        <i class="fas fa-bullseye text-secondary"></i> Visi
+                    </h4>
+                    <p class="text-lg leading-relaxed relative z-10 font-light">
+                        "Menjadi lembaga pendidikan vokasi yang <span class="font-bold text-secondary">Unggul, Berkarakter, Berwawasan Lingkungan</span>, dan mampu menghasilkan lulusan yang kompeten serta berdaya saing global di era transformasi digital."
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div class="bg-gray-50 border border-gray-100 rounded-3xl p-10 shadow-lg h-full">
+                    <h4 class="text-3xl font-bold mb-6 text-gray-800 flex items-center gap-3">
+                        <i class="fas fa-rocket text-primary"></i> Misi
+                    </h4>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start gap-4">
+                            <span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-0.5"><i class="fas fa-check text-sm"></i></span>
+                            <p>Menyelenggarakan pembelajaran berbasis <span class="font-semibold text-gray-800">Teaching Factory</span> yang selaras dengan kebutuhan Dunia Usaha dan Dunia Industri (DUDI).</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-0.5"><i class="fas fa-check text-sm"></i></span>
+                            <p>Membentuk peserta didik yang beriman, bertaqwa, disiplin, berbudaya kerja keras, dan memiliki jiwa kewirausahaan mandiri.</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-0.5"><i class="fas fa-check text-sm"></i></span>
+                            <p>Menciptakan lingkungan sekolah yang hijau, bersih, aman, dan memfasilitasi inovasi teknologi terapan.</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-0.5"><i class="fas fa-check text-sm"></i></span>
+                            <p>Membangun kemitraan strategis dengan berbagai pihak baik berskala nasional maupun internasional untuk penyaluran lulusan.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jurusan Section -->
+    <section id="jurusan" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Program Unggulan</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-primary">9 Pilihan Program Keahlian</h3>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Kami menawarkan beragam program keahlian yang disesuaikan dengan permintaan industri masa kini, didukung fasilitas praktik yang memadai.</p>
+                <div class="w-20 h-1 bg-secondary mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <!-- Grid Jurusan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Jurusan 1 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Jaringan Komputer & Telekomunikasi</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Menguasai administrasi server, keamanan siber dasar, desain web, dan infrastruktur fiber optik.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Dilengkapi lab modern untuk sertifikasi Mikrotik & Cisco. Lulusan sangat diminati oleh ISP, Data Center, dan perusahaan telekomunikasi multinasional."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 2 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Energi Biomasa</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Mempelajari konversi bahan organik dan limbah pertanian/perkebunan menjadi sumber energi terbarukan (bioenergi).
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Satu-satunya jurusan pionir di daerah. Siswa terampil mengolah limbah sawit/kelapa menjadi pellet dan biogas yang memiliki nilai ekonomi tinggi di era transisi energi."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 3 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-yellow-100 text-yellow-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Instalasi Listrik</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Fokus pada perancangan, instalasi penerangan, kelistrikan tenaga, dan dasar otomasi industri (PLC).
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Siswa mendapatkan sertifikasi kompetensi standar PLN. Peluang kerja sangat luas mulai dari sektor perumahan, kontraktor MEP bangunan tinggi, hingga kelistrikan manufaktur."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 4 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-gray-200 text-gray-700 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Permesinan</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Mempelajari proses produksi menggunakan mesin konvensional (bubut, frais) hingga mesin modern CNC dan gambar CAD.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Siswa mampu memproduksi suku cadang presisi tinggi (precision engineering). Lulusannya merupakan tulang punggung dan selalu dicari oleh industri manufaktur dan perkapalan."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 5 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-red-100 text-red-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Otomotif</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Mengkaji ilmu sistem kendaraan bermotor secara menyeluruh meliputi sasis, mekanik engine, hingga sistem elektrikal canggih.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Kurikulum adaptif terhadap perkembangan teknologi terbaru termasuk dasar-dasar kendaraan Hybrid & EV (Electric Vehicle) serta manajemen bengkel berstandar dealer resmi."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 6 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Desain Pembangunan & Informasi Bangunan</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Ahli perancangan dan estimasi biaya (RAB) bangunan gedung dan sipil menggunakan software 2D/3D (AutoCAD, SketchUp, BIM).
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Lulusan dicetak menjadi Drafter/Estimator handal dan inovatif. Sangat dibutuhkan oleh arsitek, konsultan perencana, dan developer properti dengan gaji awal yang kompetitif."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 7 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Sepeda Motor</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Berfokus pada perawatan berkala, perbaikan sistem kelistrikan, injeksi (PGM-FI), dan modifikasi sepeda motor berbagai merek.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Menyiapkan lulusan menjadi mekanik andal di bengkel resmi (AHASS/Yamaha) maupun wirausahawan mandiri dengan membuka bengkel perbaikan dan sparepart sendiri."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 8 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-teal-100 text-teal-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-truck-pickup"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Kendaraan Ringan</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Spesialisasi perbaikan mobil penumpang (passenger car), perawatan AC, transmisi otomatis/manual, dan Engine Management System.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Praktik menggunakan engine stand dan unit mobil keluaran terbaru (teknologi injeksi dan smart key). Siswa siap kerja langsung di bengkel besar dan perusahaan transportasi."</p>
+                    </div>
+                </div>
+
+                <!-- Jurusan 9 -->
+                <div class="bg-white rounded-2xl p-8 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Teknik Geomatika</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        Keahlian pemetaan permukaan bumi menggunakan instrumen Theodolite, Total Station, GPS/GNSS Geodetik, dan pemetaan udara via Drone.
+                    </p>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Keunggulan:</span>
+                        <p class="text-sm text-gray-700 italic">"Profesi langka dan eksklusif. Lulusan surveyor ini sangat vital dan dicari oleh Badan Pertanahan (BPN), perusahaan pertambangan, dan mega proyek infrastruktur jalan tol."</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Fasilitas Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-10">Fasilitas Pendukung Belajar</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6">
+                    <i class="fas fa-laptop-code text-4xl text-secondary mb-4"></i>
+                    <h4 class="font-bold">Lab Komputer & Internet</h4>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-tools text-4xl text-secondary mb-4"></i>
+                    <h4 class="font-bold">Bengkel Praktik Industri</h4>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-book-reader text-4xl text-secondary mb-4"></i>
+                    <h4 class="font-bold">Perpustakaan Digital</h4>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-mosque text-4xl text-secondary mb-4"></i>
+                    <h4 class="font-bold">Sarana Ibadah & Olahraga</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak & Footer Section -->
+    <section id="kontak" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50 rounded-3xl overflow-hidden shadow-xl flex flex-col lg:flex-row">
+                
+                <!-- Contact Info -->
+                <div class="lg:w-1/2 p-10 lg:p-16 bg-primary text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-2">Hubungi Kami</h2>
+                        <p class="text-blue-200 mb-10">Pintu kami selalu terbuka untuk pertanyaan, informasi pendaftaran, atau kerjasama industri.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-map-marker-alt text-xl text-secondary"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-lg">Alamat Kampus</h5>
+                                    <p class="text-blue-100 font-light mt-1">Jl. SKB No. 1, Sungai Beringin,<br> Kec. Tembilahan, Kab. Indragiri Hilir,<br> Riau 29214</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-phone-alt text-xl text-secondary"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-lg">Telepon / WhatsApp</h5>
+                                    <p class="text-blue-100 font-light mt-1">0812 6810 2595</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-envelope text-xl text-secondary"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-lg">Email ResmI</h5>
+                                    <p class="text-blue-100 font-light mt-1">smkn2tembilahan.inhil@gmail.com</p>
+                                    <p class="text-blue-100 font-light">info@smkn2tembilahan.sch.id</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <h5 class="font-semibold mb-4 text-blue-200 uppercase tracking-wider text-sm">Media Sosial Kami</h5>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition transform hover:scale-110 shadow-lg">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition transform hover:scale-110 shadow-lg">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition transform hover:scale-110 shadow-lg">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white text-primary flex items-center justify-center hover:bg-secondary hover:text-white transition transform hover:scale-110 shadow-lg">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps (Simulated Map visual) -->
+                <div class="lg:w-1/2 min-h-[400px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15958.824707019183!2d103.15175!3d-0.32352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e280f55b9e28981%3A0xcfc1fdbbf782e557!2sSMK%20Negeri%202%20Tembilahan!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="h-full min-h-[400px]">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Bottom -->
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 SMK Negeri 2 Tembilahan. Hak Cipta Dilindungi Undang-Undang.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const menuLinks = menu.querySelectorAll('a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-lg');
+                nav.classList.remove('shadow-md');
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.classList.add('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
